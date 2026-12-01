@@ -343,4 +343,8 @@
 |  |
 | ------- |
 | [1163-last-substring-in-lexicographical-order](https://github.com/manankundani268/Leetcode/tree/master/1163-last-substring-in-lexicographical-order) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->

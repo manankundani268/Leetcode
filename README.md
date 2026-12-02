@@ -170,6 +170,7 @@
 | [0125-valid-palindrome](https://github.com/manankundani268/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manankundani268/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/manankundani268/Leetcode/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/manankundani268/Leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/manankundani268/Leetcode/tree/master/0443-string-compression) |
 | [0475-heaters](https://github.com/manankundani268/Leetcode/tree/master/0475-heaters) |
@@ -234,6 +235,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/manankundani268/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/manankundani268/Leetcode/tree/master/0050-powx-n) |
+| [0234-palindrome-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -294,6 +296,7 @@
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/manankundani268/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/manankundani268/Leetcode/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manankundani268/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -352,6 +355,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/manankundani268/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/manankundani268/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0234-palindrome-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/manankundani268/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/manankundani268/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
